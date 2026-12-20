@@ -77,3 +77,12 @@ _config.yml         sagt GitHub Pages, was nicht veröffentlicht wird
 In `index.html` und `team.html` hängt an `style.css`, `fonts.css` und `common.js` eine Versionsnummer
 (`?v=2026-11-22d`). Nach einer Änderung an diesen Dateien das Datum erhöhen – dann laden alle Browser
 sofort die neue Version statt einer alten aus dem Zwischenspeicher.
+
+## Link-Vorschau (WhatsApp, Facebook & Co.)
+
+Beim Teilen des Links erscheint ein Vorschaubild mit Titel und Text. Dafür sorgen die Meta-Tags
+oben in `index.html` und `team.html`; die Bilder sind `img/website/vorschau-startseite.jpg` und
+`img/website/vorschau-team.jpg` (1200 × 630 px).
+
+Alle Adressen darin zeigen auf **https://noahindinger.github.io/Speckstueberl/**. Zieht die Seite
+auf eine eigene Domain um, diese Adresse in beiden Dateien ersetzen (Suchen & Ersetzen).
